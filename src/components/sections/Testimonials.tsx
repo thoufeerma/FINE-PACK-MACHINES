@@ -41,7 +41,7 @@ export default function Testimonials() {
               <div className="flex gap-1 mb-6 text-black">
                 {[...Array(5)].map((_, i) => <Star key={i} size={18} fill="currentColor" />)}
               </div>
-              <p className="text-gray-700 text-lg leading-relaxed mb-8">"{testimonial.text}"</p>
+              <p className="text-gray-700 text-lg leading-relaxed mb-8">&quot;{testimonial.text}&quot;</p>
               <div>
                 <p className="font-heading font-semibold text-black">{testimonial.author}</p>
                 <p className="text-sm text-gray-500">{testimonial.role}</p>

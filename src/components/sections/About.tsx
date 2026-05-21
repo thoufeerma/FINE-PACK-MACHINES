@@ -18,7 +18,7 @@ export default function About() {
             </h2>
             <div className="space-y-6 text-lg text-gray-500 leading-relaxed">
               <p>
-                At Fine Pack Machines and Materials, we believe that packaging is more than just containment—it's the critical final step in your product's journey. We supply state-of-the-art packaging machinery designed to elevate your operational efficiency.
+                At Fine Pack Machines and Materials, we believe that packaging is more than just containment—it&apos;s the critical final step in your product&apos;s journey. We supply state-of-the-art packaging machinery designed to elevate your operational efficiency.
               </p>
               <p>
                 From food and beverage to pharmaceutical and heavy industrial applications, our solutions are built to withstand the rigors of modern manufacturing while delivering uncompromising quality and reliability.
