@@ -31,7 +31,7 @@ export default function Timeline() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="relative z-10 text-center flex flex-col items-center"
               >
-                <div className="w-12 h-12 rounded-full bg-black text-white flex items-center justify-center font-heading font-bold text-lg mb-6 ring-8 ring-[#f5f5f7]">
+                <div className="w-12 h-12 rounded-full bg-[#03bf49] text-white flex items-center justify-center font-heading font-bold text-lg mb-6 ring-8 ring-[#f5f5f7]">
                   {index + 1}
                 </div>
                 <h3 className="text-xl font-heading font-semibold text-black mb-2">{step.title}</h3>

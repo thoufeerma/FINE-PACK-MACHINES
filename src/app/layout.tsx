@@ -17,7 +17,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${outfit.variable}`}>
-      <body className="antialiased selection:bg-black selection:text-white">
+      <body className="antialiased selection:bg-[#03bf49] selection:text-white">
         {children}
       </body>
     </html>

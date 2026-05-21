@@ -14,7 +14,7 @@ export default function ContactCTA() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="bg-black rounded-3xl p-12 md:p-20 text-center relative overflow-hidden"
+          className="bg-[#1e4b43] rounded-3xl p-12 md:p-20 text-center relative overflow-hidden"
         >
           {/* Subtle gradient glow inside the black box */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-white/5 rounded-full blur-[100px] pointer-events-none" />
@@ -26,7 +26,7 @@ export default function ContactCTA() {
             <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
               Connect with our experts today for a free consultation and find the perfect packaging machinery for your business.
             </p>
-            <Button asChild size="lg" className="bg-white text-black hover:bg-gray-100 rounded-full h-14 px-8 text-lg shadow-xl">
+            <Button asChild size="lg" className="bg-white text-[#1e4b43] hover:bg-gray-100 rounded-full h-14 px-8 text-lg shadow-xl">
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                 <MessageCircle size={22} />
                 <span>Chat with us on WhatsApp</span>
